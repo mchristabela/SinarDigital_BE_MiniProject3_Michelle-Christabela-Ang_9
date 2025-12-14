@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a href="home.html" class="back-button">← Back</a>
+
+    <h2>Submit Mood</h2>
+
+    <form id="moodForm">
+      <label>Date:</label>
+      <input type="date" name="date" required />
+
+      <label>Mood:</label>
+      <input type="text" name="mood" required />
+
+      <label>Note:</label>
+      <input type="text" name="note" />
+
+      <label>Image:</label>
+      <input type="file" id="imageInput" />
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <script src="script.js"></script>
+  </body>
+</html>
